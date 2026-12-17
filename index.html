@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vishnu K K — Senior Full Stack Software Engineer | CLI Portfolio</title>
+  <meta name="description" content="CLIfolio-inspired developer portfolio of Vishnu K K, Senior Full Stack Software Engineer with 6+ years of experience in scalable backends, Laravel, Symfony, MySQL, Vue.js, React, Docker, and agentic AI workflows.">
+  <meta name="theme-color" content="#09090b">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2.4">
+</head>
+<body>
+  <!-- Subtle architectural grid background (CLIfolio style) -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky CLI Topbar -->
+  <header class="cli-header">
+    <div class="container cli-header-inner">
+      <a href="#top" class="cli-prompt-brand" aria-label="Vishnu K K Home">
+        <span class="prompt-chevron">&gt;.</span>
+        <span class="prompt-user">vishnu.kk@portfolio:~$</span>
+        <span class="cursor-blink" aria-hidden="true"></span>
+      </a>
+
+      <nav class="cli-nav" aria-label="Primary navigation">
+        <a href="#about" class="cli-nav-link">About</a>
+        <a href="#projects" class="cli-nav-link">Projects</a>
+        <a href="#experience" class="cli-nav-link">Experience</a>
+        <a href="#stack" class="cli-nav-link">Stack</a>
+        <a href="#contact" class="cli-nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="availability-pill" title="Available for Senior Full Stack Roles">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Available</span>
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#about" class="mobile-nav-link">~/about</a>
+      <a href="#projects" class="mobile-nav-link">~/projects</a>
+      <a href="#experience" class="mobile-nav-link">~/experience</a>
+      <a href="#stack" class="mobile-nav-link">~/stack</a>
+      <a href="#contact" class="mobile-nav-link">~/contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="top" class="hero-section container">
+      <div class="terminal-window hero-terminal">
+        <div class="terminal-chrome">
+          <div class="chrome-dots" aria-hidden="true">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+          </div>
+          <span class="chrome-title">vishnu.kk@portfolio: ~</span>
+          <span class="chrome-meta">bash — 80x24</span>
+        </div>
+
+        <div class="terminal-body">
+          <p class="cmd-line">
+            <span class="cmd-prompt">&gt;. vishnu.kk@portfolio:~$</span>
+            <span class="cmd-text">./init-portfolio.sh --role="senior-fullstack-engineer"</span>
+          </p>
+
+          <h1 class="hero-wordmark"><span class="wordmark-gt">&gt;</span> Vishnu K K<span class="wordmark-cursor" aria-hidden="true">_</span></h1>
+
+          <p class="hero-kicker">Senior Full Stack Software Engineer &bull; 6+ Years</p>
+          <p class="hero-heading">Architecting scalable backends, modern UIs &amp; AI-assisted workflows.</p>
+          <p class="hero-lead">
+            6+ years building production web platforms, RESTful APIs, and full-stack applications with
+            <strong>Laravel</strong>, <strong>Symfony</strong>, <strong>Vue.js</strong>, <strong>React</strong>, <strong>MySQL</strong>, and <strong>Docker</strong>.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn btn-primary">
+              <span>$ ls ./projects</span>
+            </a>
+            <a href="assets/vishnukk-resume.pdf" download="vishnukk-resume.pdf" class="btn btn-secondary">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <span>$ contact --now</span>
+            </a>
+          </div>
+
+          <!-- Interactive Mini CLI -->
+          <div class="interactive-cli" aria-label="Interactive terminal">
+            <div class="cli-output" id="cli-output" aria-live="polite">
+              <p class="cli-line muted">Type <button type="button" class="cli-chip" data-cmd="help">help</button>, <button type="button" class="cli-chip" data-cmd="whoami">whoami</button>, <button type="button" class="cli-chip" data-cmd="skills">skills</button>, <button type="button" class="cli-chip" data-cmd="projects">projects</button>, or <button type="button" class="cli-chip" data-cmd="contact">contact</button> to explore.</p>
+            </div>
+            <form class="cli-input-row" id="cli-form">
+              <label for="cli-input" class="cmd-prompt">vishnu.kk@portfolio:~$</label>
+              <input id="cli-input" type="text" class="cli-input" placeholder="enter command (e.g. help)" autocomplete="off" spellcheck="false">
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Project Spotlight (CLIfolio style) -->
+      <article class="featured-card" aria-label="Featured Project">
+        <div class="featured-header">
+          <div>
+            <span class="featured-eyebrow">Featured Project:</span>
+            <h2 class="featured-title">Healthcare Staffing Platform (UK NHS)</h2>
+          </div>
+          <div class="featured-badges">
+            <span class="badge badge-green">PHP / Laravel</span>
+            <span class="badge badge-cyan">Vue.js</span>
+            <span class="badge badge-purple">Healthcare</span>
+          </div>
+        </div>
+
+        <p class="featured-desc">
+          Engineered compliant staffing, shift scheduling, and credentialing workflows for UK NHS healthcare operations—backed by relational MySQL optimization and automated test coverage.
+        </p>
+
+        <div class="featured-footer">
+          <div class="metrics-grid">
+            <div class="metric-box">
+              <span class="metric-value">6+ Yrs</span>
+              <span class="metric-label">Experience</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-value">10+</span>
+              <span class="metric-label">Prod &amp; Lab Apps</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-value">REST / SQL</span>
+              <span class="metric-label">Core Architecture</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-value">100%</span>
+              <span class="metric-label">SQL Integrity</span>
+            </div>
+          </div>
+
+          <div class="featured-actions">
+            <a href="#projects" class="btn btn-sm btn-primary">Explore All Projects</a>
+            <a href="#experience" class="btn btn-sm btn-secondary">View Experience</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="content-section container">
+      <div class="section-prompt-bar">
+        <span class="prompt-user">vishnu.kk@portfolio:~$</span>
+        <h2 class="section-cmd">about</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="terminal-card about-bio-card">
+          <p class="about-lead">
+            Senior Full Stack Software Engineer with 6+ years of experience building scalable web applications. Strong backend expertise in <strong>Laravel</strong>, <strong>Symfony</strong>, <strong>CakePHP</strong>, <strong>PHP</strong>, and <strong>MySQL/MariaDB</strong>, paired with <strong>JavaScript</strong>, <strong>Vue.js</strong>, and <strong>React</strong>.
+          </p>
+          <p class="about-sub">
+            Focused on automated testing (<strong>PHPUnit</strong>, <strong>Cypress</strong>), database optimization, NoSQL-to-SQL migrations, and agentic AI workflows using <strong>Claude</strong>, <strong>Antigravity CLI</strong>, and <strong>MCP</strong>.
+          </p>
+
+          <ul class="bullet-list">
+            <li>Backend Architecture &amp; RESTful APIs (PHP, Laravel, Symfony, CakePHP)</li>
+            <li>Database Engineering &amp; NoSQL-to-SQL Migrations (MySQL, MariaDB)</li>
+            <li>Frontend Delivery &amp; Component Systems (Vue.js, React, ES6+)</li>
+            <li>Automated Testing &amp; DevOps (PHPUnit, Cypress, Docker, AWS EC2, GitLab)</li>
+            <li>Agentic AI Engineering Workflows (Claude, Antigravity CLI, MCP)</li>
+          </ul>
+        </div>
+
+        <aside class="terminal-card neofetch-card" aria-label="Developer System Info">
+          <div class="neofetch-header">
+            <span class="neofetch-file">profile.json</span>
+            <span class="neofetch-size">KOCHI // HYBRID</span>
+          </div>
+          <dl class="kv-table">
+            <div class="kv-row">
+              <dt>user</dt>
+              <dd>vishnukk</dd>
+            </div>
+            <div class="kv-row">
+              <dt>real_name</dt>
+              <dd>Vishnu K K</dd>
+            </div>
+            <div class="kv-row">
+              <dt>role</dt>
+              <dd>Senior Full Stack Software Engineer</dd>
+            </div>
+            <div class="kv-row">
+              <dt>os</dt>
+              <dd>Ubuntu Linux</dd>
+            </div>
+            <div class="kv-row">
+              <dt>education</dt>
+              <dd>BCA, Mahatma Gandhi University</dd>
+            </div>
+            <div class="kv-row">
+              <dt>location</dt>
+              <dd>Kochi / Thrissur, India</dd>
+            </div>
+            <div class="kv-row">
+              <dt>languages</dt>
+              <dd>English, Malayalam, German (A1)</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Stack & Certifications Section -->
+    <section id="stack" class="content-section container">
+      <div class="section-prompt-row">
+        <div class="section-prompt-bar">
+          <span class="prompt-user">vishnu.kk@portfolio:~$</span>
+          <h2 class="section-cmd">stack --list</h2>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter technical stack">
+          <button type="button" role="tab" id="tab-all" aria-selected="true" data-filter="all" class="filter-tab">All (25)</button>
+          <button type="button" role="tab" id="tab-backend" aria-selected="false" tabindex="-1" data-filter="backend" class="filter-tab">Backend &amp; DB</button>
+          <button type="button" role="tab" id="tab-frontend" aria-selected="false" tabindex="-1" data-filter="frontend" class="filter-tab">Frontend</button>
+          <button type="button" role="tab" id="tab-ai" aria-selected="false" tabindex="-1" data-filter="ai" class="filter-tab">AI &amp; DevOps</button>
+        </div>
+      </div>
+
+      <div class="stack-cards-grid" aria-live="polite">
+        <div class="terminal-card stack-card">
+          <div class="stack-card-head">
+            <span class="stack-icon icon-green" aria-hidden="true">&lt;/&gt;</span>
+            <h3>Backend &amp; Databases</h3>
+          </div>
+          <ul class="tag-list">
+            <li class="skill-pill" data-cat="backend">PHP (OOP, MVC)</li>
+            <li class="skill-pill" data-cat="backend">Laravel</li>
+            <li class="skill-pill" data-cat="backend">Symfony</li>
+            <li class="skill-pill" data-cat="backend">CakePHP</li>
+            <li class="skill-pill" data-cat="backend">MySQL</li>
+            <li class="skill-pill" data-cat="backend">MariaDB</li>
+            <li class="skill-pill" data-cat="backend">SQL</li>
+            <li class="skill-pill" data-cat="backend">PHPUnit</li>
+          </ul>
+        </div>
+
+        <div class="terminal-card stack-card">
+          <div class="stack-card-head">
+            <span class="stack-icon icon-cyan" aria-hidden="true">{}</span>
+            <h3>Frontend &amp; Testing</h3>
+          </div>
+          <ul class="tag-list">
+            <li class="skill-pill" data-cat="frontend">JavaScript (ES6+)</li>
+            <li class="skill-pill" data-cat="frontend">Vue.js</li>
+            <li class="skill-pill" data-cat="frontend">React</li>
+            <li class="skill-pill" data-cat="frontend">Cypress</li>
+          </ul>
+        </div>
+
+        <div class="terminal-card stack-card">
+          <div class="stack-card-head">
+            <span class="stack-icon icon-purple" aria-hidden="true">⚡</span>
+            <h3>AI Workflows &amp; DevOps</h3>
+          </div>
+          <ul class="tag-list">
+            <li class="skill-pill" data-cat="ai">Claude</li>
+            <li class="skill-pill" data-cat="ai">Antigravity CLI</li>
+            <li class="skill-pill" data-cat="ai">MCP Integrations</li>
+            <li class="skill-pill" data-cat="ai">Docker</li>
+            <li class="skill-pill" data-cat="ai">AWS EC2</li>
+            <li class="skill-pill" data-cat="ai">Git / GitLab</li>
+            <li class="skill-pill" data-cat="ai">JIRA</li>
+            <li class="skill-pill" data-cat="ai">VS Code</li>
+            <li class="skill-pill" data-cat="ai">IntelliJ IDEA</li>
+          </ul>
+        </div>
+
+        <div class="terminal-card stack-card">
+          <div class="stack-card-head">
+            <span class="stack-icon icon-yellow" aria-hidden="true">★</span>
+            <h3>Certifications</h3>
+          </div>
+          <ul class="tag-list">
+            <li class="skill-pill" data-cat="ai">ISMS Certification</li>
+            <li class="skill-pill" data-cat="backend">Laravel &amp; API Development</li>
+            <li class="skill-pill" data-cat="ai">Docker Fundamentals</li>
+            <li class="skill-pill" data-cat="ai">AWS EC2 Deployment</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (Minimized by default) -->
+    <section id="projects" class="content-section container is-collapsed">
+      <div class="section-prompt-row">
+        <div class="section-prompt-bar">
+          <span class="prompt-user">vishnu.kk@portfolio:~$</span>
+          <h2 class="section-cmd">projects</h2>
+        </div>
+
+        <button type="button" class="section-toggle-btn" data-target="projects-panel" data-label="Expand (10)" aria-expanded="false" aria-controls="projects-panel">
+          [ + Expand (10) ]
+        </button>
+      </div>
+
+      <p class="section-collapsed-hint">
+        6 production deployments &amp; 4 engineering labs —
+        <button type="button" class="inline-expand-link" data-expand-target="projects">Expand projects</button>
+      </p>
+
+      <div id="projects-panel" class="section-collapsible" hidden>
+        <div class="project-filter-tabs" role="tablist" aria-label="Filter projects">
+          <button type="button" role="tab" aria-selected="true" data-project-filter="all" class="project-filter-btn">All (10)</button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-project-filter="prod" class="project-filter-btn">Production (6)</button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-project-filter="lab" class="project-filter-btn">Personal Labs (4)</button>
+        </div>
+
+        <p class="section-intro">
+          A curated collection of production enterprise systems and personal engineering labs built over 6+ years across healthcare, aviation, e-commerce, adtech, and async pipelines.
+        </p>
+
+        <div class="projects-grid">
+        <!-- Production Projects -->
+        <article class="terminal-card project-card" data-project-type="prod">
+          <div class="project-card-top">
+            <span class="project-code">PRJ-01</span>
+            <span class="badge badge-green">Healthcare</span>
+          </div>
+          <h3 class="project-title">Healthcare Staffing (UK NHS)</h3>
+          <p class="project-desc">Compliant staffing, shift allocation, and credentialing workflows built for UK NHS healthcare operations.</p>
+          <div class="project-stack-block">
+            <span class="stack-label">Tech Stack</span>
+            <ul class="tag-list">
+              <li>PHP</li>
+              <li>Laravel</li>
+              <li>Vue.js</li>
+              <li>MySQL</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="terminal-card project-card" data-project-type="prod">
+          <div class="project-card-top">
+            <span class="project-code">PRJ-02</span>
+            <span class="badge badge-cyan">Aviation</span>
+          </div>
+          <h3 class="project-title">Aviation Training &amp; Certification</h3>
+          <p class="project-desc">Pilot training, assessment workflows, and regulatory compliance tracking platform.</p>
+          <div class="project-stack-block">
+            <span class="stack-label">Tech Stack</span>
+            <ul class="tag-list">
+              <li>PHP</li>
+              <li>Laravel</li>
+              <li>MySQL</li>
+              <li>REST APIs</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="terminal-card project-card" data-project-type="prod">
+          <div class="project-card-top">
+            <span class="project-code">PRJ-03</span>
+            <span class="badge badge-purple">E-Commerce</span>
+          </div>
+          <h3 class="project-title">E-Commerce Medicine Platform</h3>
+          <p class="project-desc">Prescription-verified and non-prescription medicine ordering, inventory, and fulfillment workflows.</p>
+          <div class="project-stack-block">
+            <span class="stack-label">Tech Stack</span>
+            <ul class="tag-list">
+              <li>PHP</li>
+              <li>Laravel</li>
+              <li>MySQL</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="terminal-card project-card" data-project-type="prod">
+          <div class="project-card-top">
+            <span class="project-code">PRJ-04</span>
+            <span class="badge badge-yellow">AdTech / PM</span>
+          </div>
+          <h3 class="project-title">Project Management Tool</h3>
+          <p class="project-desc">Campaign and workflow management with Google, Yahoo, and Facebook ad platform integrations.</p>
+          <div class="project-stack-block">
+            <span class="stack-label">Tech Stack</span>
+            <ul class="tag-list">
+              <li>PHP</li>
+              <li>Laravel</li>
+              <li>REST APIs</li>
+              <li>MySQL</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="terminal-card project-card" data-project-type="prod">
+          <div class="project-card-top">
+            <span class="project-code">PRJ-05</span>
+            <span class="badge badge-cyan">Real-Time</span>
+          </div>
+          <h3 class="project-title">Event Scheduling &amp; Communication Platforms</h3>
+          <p class="project-desc">Scheduling workflows for Japan-based clients and real-time international chat experiences.</p>
+          <div class="project-stack-block">
+            <span class="stack-label">Tech Stack</span>
+            <ul class="tag-list">
+              <li>PHP</li>
+              <li>Vue.js</li>
+              <li>MySQL</li>
+              <li>REST APIs</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="terminal-card project-card" data-project-type="prod">
+          <div class="project-card-top">
+            <span class="project-code">PRJ-06</span>
+            <span class="badge badge-green">EdTech</span>
+          </div>
+          <h3 class="project-title">Education E-Commerce Platform</h3>
+          <p class="project-desc">Institution-student catalog, course discovery, and enrollment flows for educational services.</p>
+          <div class="project-stack-block">
+            <span class="stack-label">Tech Stack</span>
+            <ul class="tag-list">
+              <li>PHP</li>
+              <li>Laravel</li>
+              <li>MySQL</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Personal Projects -->
+        <article class="terminal-card project-card" data-project-type="lab">
+          <div class="project-card-top">
+            <span class="project-code">LAB-01</span>
+            <span class="badge badge-purple">Symfony</span>
+          </div>
+          <h3 class="project-title">Async Webhook Processor</h3>
+          <p class="project-desc">Asynchronous webhook ingestion pipeline powered by Symfony Messenger and event subscribers.</p>
+          <div class="project-stack-block">
+            <span class="stack-label">Tech Stack</span>
+            <ul class="tag-list">
+              <li>PHP</li>
+              <li>Symfony</li>
+              <li>Messenger</li>
+              <li>EventSubscriber</li>
+              <li>API</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="terminal-card project-card" data-project-type="lab">
+          <div class="project-card-top">
+            <span class="project-code">LAB-02</span>
+            <span class="badge badge-purple">Symfony</span>
+          </div>
+          <h3 class="project-title">Mini URL Shortener &amp; Click Tracker</h3>
+          <p class="project-desc">URL shortener with click analytics built using Doctrine ORM, PHP Attributes, and Console commands.</p>
+          <div class="project-stack-block">
+            <span class="stack-label">Tech Stack</span>
+            <ul class="tag-list">
+              <li>PHP</li>
+              <li>Symfony</li>
+              <li>Doctrine</li>
+              <li>Attributes</li>
+              <li>Console</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="terminal-card project-card" data-project-type="lab">
+          <div class="project-card-top">
+            <span class="project-code">LAB-03</span>
+            <span class="badge badge-purple">Symfony</span>
+          </div>
+          <h3 class="project-title">Cached API Aggregator</h3>
+          <p class="project-desc">Resilient API aggregation layer featuring HttpClient, response caching, and rate limiting.</p>
+          <div class="project-stack-block">
+            <span class="stack-label">Tech Stack</span>
+            <ul class="tag-list">
+              <li>PHP</li>
+              <li>Symfony</li>
+              <li>HttpClient</li>
+              <li>Cache</li>
+              <li>Rate Limiter</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="terminal-card project-card" data-project-type="lab">
+          <div class="project-card-top">
+            <span class="project-code">LAB-04</span>
+            <span class="badge badge-cyan">React</span>
+          </div>
+          <h3 class="project-title">Classifieds Marketplace &amp; Streaming UI</h3>
+          <p class="project-desc">Responsive React applications with reusable component architecture and REST API integration.</p>
+          <div class="project-stack-block">
+            <span class="stack-label">Tech Stack</span>
+            <ul class="tag-list">
+              <li>React</li>
+              <li>JavaScript</li>
+              <li>REST APIs</li>
+            </ul>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section (Minimized by default) -->
+    <section id="experience" class="content-section container is-collapsed">
+      <div class="section-prompt-row">
+        <div class="section-prompt-bar">
+          <span class="prompt-user">vishnu.kk@portfolio:~$</span>
+          <h2 class="section-cmd">experience</h2>
+        </div>
+
+        <button type="button" class="section-toggle-btn" data-target="experience-panel" data-label="Expand (5)" aria-expanded="false" aria-controls="experience-panel">
+          [ + Expand (5) ]
+        </button>
+      </div>
+
+      <p class="section-collapsed-hint">
+        6+ years across Cubet, Innovature, Accoty, EnigmaX &amp; Freelance —
+        <button type="button" class="inline-expand-link" data-expand-target="experience">Expand timeline</button>
+      </p>
+
+      <div id="experience-panel" class="section-collapsible" hidden>
+        <p class="section-intro">
+          6+ years of progressive backend and full-stack engineering across product startups, agencies, and global delivery teams.
+        </p>
+
+        <div class="experience-list">
+        <article class="terminal-card exp-card is-current">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Senior Software Engineer</h3>
+              <p class="exp-company">Cubet &bull; Kochi (Hybrid)</p>
+            </div>
+            <span class="exp-period">2025 – Present</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Architect and maintain PHP/Laravel backend systems, RESTful APIs, and responsive JavaScript/Vue.js components across the full SDLC.</li>
+            <li>Led NoSQL-to-SQL/MySQL backend migration, improving data integrity and query performance.</li>
+            <li>Write automated tests (PHPUnit, Cypress), manage Git workflows, and use agentic AI/MCP workflows (Claude, Antigravity CLI) to boost delivery quality.</li>
+          </ul>
+        </article>
+
+        <article class="terminal-card exp-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Software Engineer</h3>
+              <p class="exp-company">Innovature &bull; Kochi</p>
+            </div>
+            <span class="exp-period">2022 – 2025</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Developed and maintained PHP (Laravel, CakePHP) backends, REST APIs, and interactive Vue.js interfaces.</li>
+            <li>Led MySQL optimization and architectural improvements via Git/GitLab, JIRA, and automated testing.</li>
+          </ul>
+        </article>
+
+        <article class="terminal-card exp-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Backend Developer</h3>
+              <p class="exp-company">Accoty</p>
+            </div>
+            <span class="exp-period">2021 – 2022</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Built and optimized RESTful PHP/Laravel APIs for EzyEdu, managing AWS EC2 and MySQL.</li>
+          </ul>
+        </article>
+
+        <article class="terminal-card exp-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Backend Developer</h3>
+              <p class="exp-company">EnigmaX</p>
+            </div>
+            <span class="exp-period">2020 – 2021</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Developed RESTful APIs with secure auth, relational DB schemas, and frontend API integration.</li>
+          </ul>
+        </article>
+
+        <article class="terminal-card exp-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Backend Developer</h3>
+              <p class="exp-company">Freelance</p>
+            </div>
+            <span class="exp-period">2020</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Built a PHP/Laravel admin dashboard and CRUD features for a jewellery retail business on Namecheap hosting.</li>
+          </ul>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="content-section container">
+      <div class="section-prompt-bar">
+        <span class="prompt-user">vishnu.kk@portfolio:~$</span>
+        <h2 class="section-cmd">contact</h2>
+      </div>
+
+      <p class="section-intro">
+        Looking to scale a backend platform, modernize a full-stack application, or collaborate on AI-assisted engineering workflows? Let's connect.
+      </p>
+
+      <div class="contact-grid">
+        <div class="contact-commands">
+          <div class="terminal-card contact-item">
+            <div class="contact-cmd">$ email</div>
+            <div class="contact-value-row">
+              <a href="mailto:vishnukk10kk@gmail.com">vishnukk10kk@gmail.com</a>
+              <button type="button" class="copy-btn" data-copy="vishnukk10kk@gmail.com" aria-label="Copy email address">Copy</button>
+            </div>
+          </div>
+
+          <div class="terminal-card contact-item">
+            <div class="contact-cmd">$ phone</div>
+            <div class="contact-value-row">
+              <a href="tel:+919539092273">+91 9539092273</a>
+              <button type="button" class="copy-btn" data-copy="+919539092273" aria-label="Copy phone number">Copy</button>
+            </div>
+          </div>
+
+          <div class="terminal-card contact-item">
+            <div class="contact-cmd">$ linkedin</div>
+            <div class="contact-value-row">
+              <a href="https://www.linkedin.com/in/vishnu-kk" target="_blank" rel="noopener noreferrer">linkedin.com/in/vishnu-kk</a>
+            </div>
+          </div>
+
+          <div class="terminal-card contact-item">
+            <div class="contact-cmd">$ resume</div>
+            <div class="contact-value-row">
+              <a href="assets/vishnukk-resume.pdf" download="vishnukk-resume.pdf">vishnukk-resume.pdf (Download)</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="terminal-card contact-form" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" type="text" required minlength="2" maxlength="80" autocomplete="name" aria-describedby="contact-name-error" placeholder="Jane Doe">
+            <span class="field-error" id="contact-name-error" role="alert"></span>
+          </div>
+          <div class="form-field">
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" required maxlength="120" autocomplete="email" aria-describedby="contact-email-error" placeholder="jane@company.com">
+            <span class="field-error" id="contact-email-error" role="alert"></span>
+          </div>
+          <div class="form-field">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="4" required minlength="10" maxlength="2000" aria-describedby="contact-message-error" placeholder="Tell me about your project or role..."></textarea>
+            <span class="field-error" id="contact-message-error" role="alert"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">$ send --message</button>
+          <p class="form-note" id="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cli-footer">
+    <div class="container cli-footer-inner">
+      <span>&copy; Vishnu K K | 2026</span>
+      <span class="footer-status">STATUS: AVAILABLE FOR SENIOR FULL STACK ROLES // KOCHI HYBRID</span>
+      <span class="footer-version">v2.0.0</span>
+    </div>
+  </footer>
+
+  <script src="app.js?v=2.2" defer></script>
+</body>
+</html>
